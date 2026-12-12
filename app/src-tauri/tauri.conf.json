@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Black Box",
+  "version": "0.1.0",
+  "identifier": "sk.mip.blackbox",
+  "build": { "frontendDist": "../ui" },
+  "app": {
+    "windows": [{ "title": "Black Box", "width": 900, "height": 700 }],
+    "security": { "csp": null }
+  },
+  "bundle": { "active": true, "targets": "all", "icon": ["icons/icon.png", "icons/icon.ico"] }
+}

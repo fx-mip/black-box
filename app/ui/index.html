@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="sk"><head><meta charset="utf-8"><title>Black Box</title>
+<style>body{font-family:sans-serif;margin:1em}table{border-collapse:collapse}td,th{border:1px solid #999;padding:2px 6px}.warn{background:#fbb}input{margin-right:4px}</style>
+</head><body>
+<h1>Black Box</h1>
+<h2>Termíny</h2>
+<form id="f">
+<input id="t" placeholder="Názov" required><input id="c" placeholder="Predmet">
+<input id="d" type="date" required><input id="h" type="number" min="0.5" step="0.5" placeholder="Hodiny" required>
+<button>Pridať</button></form>
+<table id="dl"></table>
+<p>Limit hodín/týždeň: <input id="lim" type="number" value="20" style="width:4em"></p>
+<h2>Upozornenia (najbližších 14 dní)</h2><div id="alerts"></div>
+<h2>Časová os týždňov</h2><table id="weeks"></table>
+<script src="app.js"></script>
+</body></html>
